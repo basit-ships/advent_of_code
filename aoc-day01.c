@@ -9,7 +9,7 @@ typedef struct {
 
 
 int main () {
-    FILE *pFile = fopen("C:\\Users\\USER\\Desktop\\AoC_Inputs\\example-day01.txt", "r");
+    FILE *pFile = fopen("C:\\Users\\USER\\Desktop\\AoC_Inputs\\inputs\\day01.txt", "r");
     int buffer[4092] = {0};
     int count = 0;
     Entry entries[sizeof(buffer) / sizeof(buffer[0])] = {0};
